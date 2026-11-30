@@ -171,7 +171,7 @@
    "venue": "Litteraturhuset",
    "actor": "Stavanger Litteraturhus",
    "cat": "ord",
-   "url": "https://www.litthusstvg.no/program/nobelprisane-2025-forklart-for-folk-flest-d734b",
+   "url": "https://www.litthusstvg.no/program/nobelprisane-2026-forklart-for-folk-flest-",
    "img": "https://images.squarespace-cdn.com/content/v1/67c94eb1d576327f0724405f/1762518754398-AVY961O85ARF2987FMZL/Nobelprisen+II_liten.jpg",
    "desc": "Arrangør: Universitetet i Stavanger Arrangementet er gratis",
    "tags": ""
@@ -452,6 +452,30 @@
    "url": "https://www.folken.no/shows/17022-ingenting",
    "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017022/mediumingenting-lt.jpg.jpg",
    "desc": "",
+   "tags": "konsert"
+  },
+  {
+   "date": "2027-01-16",
+   "t": "20:00",
+   "title": "Vok Ens & John Derek Bishop",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "konsert",
+   "url": "https://www.folken.no/shows/17624-vok-ens--john-derek-bishop",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017624/mediumvokens-lt.jpg.jpg",
+   "desc": "Seks improviserende vokalister møter en musiker som live-sampler og manipulerer den allerede utforskende vokalen.",
+   "tags": "konsert"
+  },
+  {
+   "date": "2027-01-22",
+   "t": "21:00",
+   "title": "Sex Magick Wizards",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "konsert",
+   "url": "https://www.folken.no/shows/17153-sex-magick-wizards",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017153/mediumVISH-04.jpg.jpg",
+   "desc": "Sex Magick Wizards er en norsk-samisk kvartett som blander psykedelisk rock, fri improvisasjon og joik til hypnotiske, rituelle lydlandskap.",
    "tags": "konsert"
   },
   {
@@ -851,6 +875,18 @@
    "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_7uM1l9DC1",
    "desc": "Marianne Engebretsen slapp albumet Sentimental Sparks denne høsten. Laget mellom flytteesker, klesvask, malekoster og barnehagelevering er resultatet et 11-sporsalbum som uten tvil har truffet en nerve hos hennes stadig voksende publikum.   \n  \nPlata fikk terningkast fem av Nettavisen, og Hammerø sk",
    "tags": "konsert loftet"
+  },
+  {
+   "date": "2027-01-31",
+   "t": "16:30",
+   "title": "Lyttekveld på Resepsjonen",
+   "venue": "Tou",
+   "actor": "Tou Scene",
+   "cat": "annet",
+   "url": "https://www.touofficial.com/events/lyttekveld-p-resepsjonen/bWml1q7Aps",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_Ethrw_e95",
+   "desc": "31. januar inviterer musiker Emilie Eie og sommelier César Garduño til en eksklusiv lyttekveld på Resepsjonen, to uker før albumet \"If I Lose My Breath\" offisielt er ute i verden. Denne kvelden blir første mulighet til å høre det innspilte albumet i sin helhet samt skaffe seg vinylen før den treffer",
+   "tags": "lyttekveld smaking forhåndsslipp"
   },
   {
    "date": "2027-02-20",
