@@ -105,18 +105,6 @@
  ],
  "litteraturhuset": [
   {
-   "date": "2026-11-30",
-   "t": "18:00",
-   "title": "Silent Bookclub // Stille bokklubb: November",
-   "venue": "Litteraturhuset",
-   "actor": "Stavanger Litteraturhus",
-   "cat": "ord",
-   "url": "https://www.litthusstvg.no/program/silent-bookclub-stille-bokklubb-november",
-   "img": "https://images.squarespace-cdn.com/content/v1/67c94eb1d576327f0724405f/1761211073940-55CQ7KIKM33QUIUJFGJZ/Silent+Bookclub+.png",
-   "desc": "Arrangør: Silent Bookclub Stavanger og Litthusstvg",
-   "tags": ""
-  },
-  {
    "date": "2026-12-02",
    "t": "19:00",
    "title": "Skeiv Mamma og Streit Ikkje-mor",
@@ -214,18 +202,6 @@
   }
  ],
  "folken": [
-  {
-   "date": "2026-11-30",
-   "t": "19:00",
-   "title": "Improworkshop med Stavanger Impro - Gratis!",
-   "venue": "Folken",
-   "actor": "Folken",
-   "cat": "scene",
-   "url": "https://www.folken.no/shows/17311-improworkshop-med-stavanger-impro-gratis",
-   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017311/mediumWorkshop-lt.jpg.jpg",
-   "desc": "Hiv deg rundt og bli med Stavanger Impro på denne deilige galskapen!",
-   "tags": "teater"
-  },
   {
    "date": "2026-12-01",
    "t": "20:00",
@@ -899,6 +875,18 @@
    "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_EsG-ZKKQs",
    "desc": "Etter en festivalsommer med gode anmeldelser og godt publikumsoppmøte tar Bendik albumet «Hysj» med ut på klubbturné. Fra januar til mars spiller hun i ni byer, fra Alta i nord til Stavanger i sør og avslutter turneen i Stockholm.",
    "tags": "rock"
+  },
+  {
+   "date": "2027-02-26",
+   "t": "20:00",
+   "title": "Stavangerensemblet går i Hundane",
+   "venue": "Tou",
+   "actor": "Tou Scene",
+   "cat": "konsert",
+   "url": "https://www.touofficial.com/events/stavangerensemblet-g-r-i-hundane/rxJDZGYybJ",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/events/stavangerensemblet-gaar-i-hundane-16618_oxnGt5MMN",
+   "desc": "«De biter fra seg. Bjeffer og gneldrer. De er tette, tøffe og harde. Men også dype, myke og vare.» Slik beskrev Stavanger Aftenblad energien da bandet Hundane for alvor tok opp arven etter byens mest legendariske rockeband.",
+   "tags": "musikk"
   },
   {
    "date": "2027-03-05",
