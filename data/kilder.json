@@ -105,18 +105,6 @@
  ],
  "litteraturhuset": [
   {
-   "date": "2026-12-02",
-   "t": "19:00",
-   "title": "Skeiv Mamma og Streit Ikkje-mor",
-   "venue": "Litteraturhuset",
-   "actor": "Stavanger Litteraturhus",
-   "cat": "ord",
-   "url": "https://www.litthusstvg.no/program/skeiv-mamma-og-streit-ikkje-mor",
-   "img": "https://images.squarespace-cdn.com/content/v1/67c94eb1d576327f0724405f/1793366632336-15O2OI639T1T62U0KY28/Skeiv+mamma+og+streit+ikkje-mor.jpg",
-   "desc": "Arrangør: Litteraturhuset i Stavanger Kjøp billett",
-   "tags": ""
-  },
-  {
    "date": "2026-12-03",
    "t": "18:00",
    "title": "Julefest og stipendutdeling for litteraturfeltet i Rogaland",
@@ -202,30 +190,6 @@
   }
  ],
  "folken": [
-  {
-   "date": "2026-12-02",
-   "t": "20:00",
-   "title": "Standup i Grottene hver onsdag",
-   "venue": "Folken",
-   "actor": "Folken",
-   "cat": "scene",
-   "url": "https://www.folken.no/shows/17239-standup-i-grottene-hver-onsdag",
-   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017239/mediumGrottene-Folken.jpg.jpg",
-   "desc": "\"De nyaste gjør sitt besta, og de beste gjør sitt nyaste!\"",
-   "tags": "comedy"
-  },
-  {
-   "date": "2026-12-02",
-   "t": "20:00",
-   "title": "Bigbang",
-   "venue": "Folken",
-   "actor": "Folken",
-   "cat": "konsert",
-   "url": "https://www.folken.no/shows/16941-bigbang",
-   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000016941/mediumbigbang2026-lt-ONS.jpg.jpg",
-   "desc": "",
-   "tags": "konsert"
-  },
   {
    "date": "2026-12-03",
    "t": "20:00",
@@ -431,6 +395,18 @@
    "tags": "konsert"
   },
   {
+   "date": "2027-01-20",
+   "t": "19:30",
+   "title": "Filmklubb: Wag The Dog (1997)",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "film",
+   "url": "https://www.folken.no/shows/17506-filmklubb-wag-the-dog-1997",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017506/mediumwag-lt.jpg.jpg",
+   "desc": "",
+   "tags": "film"
+  },
+  {
    "date": "2027-01-22",
    "t": "21:00",
    "title": "Sex Magick Wizards",
@@ -440,6 +416,30 @@
    "url": "https://www.folken.no/shows/17153-sex-magick-wizards",
    "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017153/mediumVISH-04.jpg.jpg",
    "desc": "Sex Magick Wizards er en norsk-samisk kvartett som blander psykedelisk rock, fri improvisasjon og joik til hypnotiske, rituelle lydlandskap.",
+   "tags": "konsert"
+  },
+  {
+   "date": "2027-01-27",
+   "t": "19:30",
+   "title": "Filmklubb: A Time For Drunken Horses (2000)",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "film",
+   "url": "https://www.folken.no/shows/17586-filmklubb-a-time-for-drunken-horses-2",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017586/mediumdrunk-lt.jpg.jpg",
+   "desc": "",
+   "tags": "film"
+  },
+  {
+   "date": "2027-02-04",
+   "t": "20:00",
+   "title": "Jaa9 & OnklP",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "konsert",
+   "url": "https://www.folken.no/shows/17531-jaa9--onklp",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017531/mediumjaa9onklp-lt.jpg.jpg",
+   "desc": "",
    "tags": "konsert"
   },
   {
@@ -453,6 +453,18 @@
    "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017321/mediumropstad-lt.jpg.jpg",
    "desc": "Erlend Ropstad er tilbake for å holde en dunderpreken i rockens kirke.",
    "tags": "konsert"
+  },
+  {
+   "date": "2027-02-10",
+   "t": "19:30",
+   "title": "Filmklubb: The Most Precious of Cargoes (2024)",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "film",
+   "url": "https://www.folken.no/shows/17507-filmklubb-the-most-precious-of-cargoes-224",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017507/mediumcargo-lt.jpg.jpg",
+   "desc": "",
+   "tags": "film"
   },
   {
    "date": "2027-02-12",
@@ -489,6 +501,18 @@
    "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017290/mediumkakk-lt.jpg.jpg",
    "desc": "Kakkmaddafakka tar Hest 15-turneen til Stavanger og Folken!",
    "tags": "konsert"
+  },
+  {
+   "date": "2027-02-24",
+   "t": "19:30",
+   "title": "Filmklubb: The Bothersome Man (2006)",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "film",
+   "url": "https://www.folken.no/shows/17508-filmklubb-the-bothersome-man-26",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017508/mediumBOTHER-LT.jpg.jpg",
+   "desc": "",
+   "tags": "film"
   },
   {
    "date": "2027-02-26",
@@ -551,6 +575,18 @@
    "tags": "konsert"
   },
   {
+   "date": "2027-03-10",
+   "t": "19:30",
+   "title": "Filmklubb: I Am Cuba (1964)",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "film",
+   "url": "https://www.folken.no/shows/17509-filmklubb-i-am-cuba-1964",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017509/mediumcuba-lt.jpg.jpg",
+   "desc": "",
+   "tags": "film"
+  },
+  {
    "date": "2027-03-12",
    "t": "20:00",
    "title": "Motorpsycho",
@@ -575,6 +611,18 @@
    "tags": "comedy"
   },
   {
+   "date": "2027-03-31",
+   "t": "19:30",
+   "title": "Filmklubb: All We Imagine As Light (2024)",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "film",
+   "url": "https://www.folken.no/shows/17510-filmklubb-all-we-imagine-as-light-224",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017510/mediumlight-lt.jpg.jpg",
+   "desc": "",
+   "tags": "film"
+  },
+  {
    "date": "2027-04-03",
    "t": "21:00",
    "title": "Bokassa",
@@ -587,6 +635,18 @@
    "tags": "konsert"
   },
   {
+   "date": "2027-04-14",
+   "t": "19:30",
+   "title": "Filmklubb: Head-On (2004)",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "film",
+   "url": "https://www.folken.no/shows/17511-filmklubb-head-on-24",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017511/mediumgegen-lt.jpg.jpg",
+   "desc": "",
+   "tags": "film"
+  },
+  {
    "date": "2027-04-16",
    "t": "20:00",
    "title": "Stand Up Klubbkveld",
@@ -597,6 +657,18 @@
    "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017516/mediumdefault_file-1793113304.jpg.jpg",
    "desc": "",
    "tags": "comedy"
+  },
+  {
+   "date": "2027-04-28",
+   "t": "19:30",
+   "title": "Filmklubb: The Adventures of Priscilla, Queen of the Desert (1994)",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "film",
+   "url": "https://www.folken.no/shows/17512-filmklubb-the-adventures-of-priscilla-queen-of-the-desert-1994",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017512/mediumprisc-lt.jpg.jpg",
+   "desc": "",
+   "tags": "film"
   },
   {
    "date": "2027-05-13",
@@ -649,16 +721,16 @@
  ],
  "tou": [
   {
-   "date": "2026-12-02",
-   "t": "09:00",
-   "title": "Stavanger Music Production Week 2026",
+   "date": "2026-12-03",
+   "t": "17:00",
+   "title": "Musikkbingo på Ry",
    "venue": "Tou",
    "actor": "Tou Scene",
-   "cat": "annet",
-   "url": "https://www.touofficial.com/events/stavanger-music-production-week-2026/B6I91HglGK",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/events/stavanger-music-production-week-2026-16597_LBl-MogLmL",
-   "desc": "Stavanger Music Production Week 2026 takes place in Maskinhallen and Scene 1 at Tou from December 2nd to December 4th.",
-   "tags": "program/annet"
+   "cat": "konsert",
+   "url": "https://www.touofficial.com/events/musikkbingo-p-ry/wrWc0XJM8h",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_qtPp-xjAR",
+   "desc": "Musikkbingo på Ry har blitt en suksess, og vi kjører ny runde annenhver uke. Kvelden består av tre runder, som betyr tre sjanser til å rope BINGO!!",
+   "tags": "musikk musikkquiz"
   },
   {
    "date": "2026-12-04",
@@ -692,8 +764,8 @@
    "actor": "Tou Scene",
    "cat": "annet",
    "url": "https://www.touofficial.com/events/maskindans-gorrlaus/qhGz7Iobtp",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_NzjmrGPeM",
-   "desc": "Tou, Perkapella og Gorrlaus presenterer: Maskindans × Gorrlaus ",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_3xw_CvtL_",
+   "desc": "Tou, Perkapella og Gorrlaus presenterer: Maskindans × Gorrlaus🎻🔊",
    "tags": "club"
   },
   {
@@ -802,7 +874,7 @@
    "url": "https://www.touofficial.com/events/h-rte-du/64D2HdOmQo",
    "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_5QSA-YksL",
    "desc": "Ryktene har begynt å gå. Noen sier de har hørt hvem som kommer. Andre påstår at de vet litt mer enn de egentlig gjør. Men én ting er sikkert: Den 22. desember skjer det noe helt spesielt i Maskinhallen på Tou.",
-   "tags": "musikk"
+   "tags": "musikk veldedighetskonsert hemmelige-artister"
   },
   {
    "date": "2026-12-28",
