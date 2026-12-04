@@ -105,18 +105,6 @@
  ],
  "litteraturhuset": [
   {
-   "date": "2026-12-03",
-   "t": "18:00",
-   "title": "Julefest og stipendutdeling for litteraturfeltet i Rogaland",
-   "venue": "Litteraturhuset",
-   "actor": "Stavanger Litteraturhus",
-   "cat": "ord",
-   "url": "https://www.litthusstvg.no/program/julefest-og-stipendutdeling-for-litteraturfeltet-i-rogaland",
-   "img": "https://images.squarespace-cdn.com/content/v1/67c94eb1d576327f0724405f/1795181165940-2YY0HX82GXOW4POVG6SF/Design+uten+navn+%283%29.jpg",
-   "desc": "Arrangør: Tekstallianse, Rogaland Forfattarlag, Rogaland Fylkeskommune og Litthusstvg",
-   "tags": ""
-  },
-  {
    "date": "2026-12-06",
    "t": "12:00",
    "title": "Julemarked",
@@ -190,18 +178,6 @@
   }
  ],
  "folken": [
-  {
-   "date": "2026-12-03",
-   "t": "20:00",
-   "title": "Bigbang",
-   "venue": "Folken",
-   "actor": "Folken",
-   "cat": "konsert",
-   "url": "https://www.folken.no/shows/17353-bigbang",
-   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017353/mediumbigbang2026-lt-TORS.jpg.jpg",
-   "desc": "",
-   "tags": "konsert"
-  },
   {
    "date": "2026-12-04",
    "t": "21:00",
@@ -431,6 +407,18 @@
    "tags": "film"
   },
   {
+   "date": "2027-01-28",
+   "t": "20:00",
+   "title": "Strømklang: Brutter",
+   "venue": "Folken",
+   "actor": "Strømklang",
+   "cat": "konsert",
+   "url": "https://www.folken.no/shows/17550-stromklang-brutter",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017550/medium02_Brutter-av-CarstenAniksdal-2015_RGB_300dpi.jpg.jpg",
+   "desc": "Fredrik og Christian Wallumrød er Brutter. Et dypdykk ned i dekonstruert beatmusikk.",
+   "tags": "konsert"
+  },
+  {
    "date": "2027-02-04",
    "t": "20:00",
    "title": "Jaa9 & OnklP",
@@ -439,7 +427,7 @@
    "cat": "konsert",
    "url": "https://www.folken.no/shows/17531-jaa9--onklp",
    "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017531/mediumjaa9onklp-lt.jpg.jpg",
-   "desc": "",
+   "desc": "25 år, utallige konserter, en solid låtkatalog og historier nok til å fylle flere liv.",
    "tags": "konsert"
   },
   {
@@ -720,18 +708,6 @@
   }
  ],
  "tou": [
-  {
-   "date": "2026-12-03",
-   "t": "17:00",
-   "title": "Musikkbingo på Ry",
-   "venue": "Tou",
-   "actor": "Tou Scene",
-   "cat": "konsert",
-   "url": "https://www.touofficial.com/events/musikkbingo-p-ry/wrWc0XJM8h",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_qtPp-xjAR",
-   "desc": "Musikkbingo på Ry har blitt en suksess, og vi kjører ny runde annenhver uke. Kvelden består av tre runder, som betyr tre sjanser til å rope BINGO!!",
-   "tags": "musikk musikkquiz"
-  },
   {
    "date": "2026-12-04",
    "t": "19:00",
