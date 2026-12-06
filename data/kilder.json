@@ -105,18 +105,6 @@
  ],
  "litteraturhuset": [
   {
-   "date": "2026-12-06",
-   "t": "12:00",
-   "title": "Julemarked",
-   "venue": "Litteraturhuset",
-   "actor": "Stavanger Litteraturhus",
-   "cat": "ord",
-   "url": "https://www.litthusstvg.no/program/julemarked-1",
-   "img": "https://images.squarespace-cdn.com/content/v1/67c94eb1d576327f0724405f/1793009665296-6SZJC6S7K83MAXG7F1CU/855833306_1963370038333911_8625620840489210167_n.jpg",
-   "desc": "Arrangør: Elefant og Litteraturhuset i Stavanger",
-   "tags": ""
-  },
-  {
    "date": "2026-12-08",
    "t": "18:00",
    "title": "Samlesing",
@@ -719,6 +707,18 @@
    "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_wExD7ZhXe",
    "desc": "INNI (nummer 2) handlar om Pål og Geir, to litt for gamle gutar som har gitt opp å kjempa mot forfallet. No har Geir flytta inn med ein kjærast, og har for fyrste gong på mange år noko å tapa. Pål er att åleine, og det kan vel ikkje vera rettvist at berre han skal sitta att i driten?",
    "tags": "teater scenekunst"
+  },
+  {
+   "date": "2026-12-17",
+   "t": "17:00",
+   "title": "Julemusikkbingo på Ry",
+   "venue": "Tou",
+   "actor": "Tou Scene",
+   "cat": "annet",
+   "url": "https://www.touofficial.com/events/julemusikkbingo-p-ry/ty1s5DN49d",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_ilEg4X58b",
+   "desc": "Vi inviterer til julemusikkbingo på Ry! Denne gangen bytter vi ut sangene med juleklassikere, og lover en kveld fylt med kjente og mindre kjente julelåter.",
+   "tags": "quiz ry"
   },
   {
    "date": "2026-12-17",
