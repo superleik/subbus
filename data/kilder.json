@@ -83,7 +83,7 @@
    "actor": "Galleri Opdahl",
    "cat": "kunst",
    "url": "https://www.galleriopdahl.no/",
-   "img": "https://cdn.sanity.io/images/3tt2t14f/production/d1eaf1d6e18abbcfc3269a135c1a4b61e28aa939-1376x912.jpg?w=400",
+   "img": "https://cdn.sanity.io/images/3tt2t14f/production/ad9c8ee4af667bd9fa4769c081262fca47889a1f-2428x2059.jpg?w=400",
    "desc": "",
    "tags": "exhibition"
   }
@@ -190,30 +190,6 @@
   }
  ],
  "folken": [
-  {
-   "date": "2026-12-05",
-   "t": "19:00",
-   "title": "Grottedans #7",
-   "venue": "Folken",
-   "actor": "Folken",
-   "cat": "annet",
-   "url": "https://www.folken.no/shows/17411-grottedans-7",
-   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017411/mediumGROTTEDANS.jpg.jpg",
-   "desc": "",
-   "tags": "annet"
-  },
-  {
-   "date": "2026-12-05",
-   "t": "21:00",
-   "title": "Kompisane te Leif - UTSOLGT!",
-   "venue": "Folken",
-   "actor": "Folken",
-   "cat": "konsert",
-   "url": "https://www.folken.no/shows/17377-kompisane-te-leif-utsolgt",
-   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017377/mediumleif-lt.jpg.jpg",
-   "desc": "",
-   "tags": "konsert"
-  },
   {
    "date": "2026-12-07",
    "t": "19:00",
@@ -708,18 +684,6 @@
   }
  ],
  "tou": [
-  {
-   "date": "2026-12-05",
-   "t": "22:00",
-   "title": "Maskindans × Gorrlaus ",
-   "venue": "Tou",
-   "actor": "Tou Scene",
-   "cat": "annet",
-   "url": "https://www.touofficial.com/events/maskindans-gorrlaus/qhGz7Iobtp",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_3xw_CvtL_",
-   "desc": "Tou, Perkapella og Gorrlaus presenterer: Maskindans × Gorrlaus🎻🔊",
-   "tags": "club"
-  },
   {
    "date": "2026-12-10",
    "t": "17:00",
