@@ -105,18 +105,6 @@
  ],
  "litteraturhuset": [
   {
-   "date": "2026-12-08",
-   "t": "18:00",
-   "title": "Samlesing",
-   "venue": "Litteraturhuset",
-   "actor": "Stavanger Litteraturhus",
-   "cat": "ord",
-   "url": "https://www.litthusstvg.no/program/samlesing-fphed",
-   "img": "https://images.squarespace-cdn.com/content/v1/67c94eb1d576327f0724405f/1793364786820-DD2VGY0WES2POYTMDTU3/unsplash-image-7C2JUQRJ5hE.jpg",
-   "desc": "Arrangør: Litteraturhuset i Stavanger Påmelding",
-   "tags": ""
-  },
-  {
    "date": "2026-12-09",
    "t": "19:00",
    "title": "Nobelprisane 2026 forklart for folk flest",
@@ -295,8 +283,20 @@
    "cat": "konsert",
    "url": "https://www.folken.no/shows/17022-ingenting",
    "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017022/mediumingenting-lt.jpg.jpg",
-   "desc": "",
+   "desc": "Ingenting er en av Sandnes sine store merkevarer og fast inventar på Folken siden begynnelsen og leverer fortsatt befriende, upretensiøst rock.",
    "tags": "konsert"
+  },
+  {
+   "date": "2027-01-12",
+   "t": "20:00",
+   "title": "FolkenQuiz - hver tirsdag!",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17555-folkenquiz-hver-tirsdag",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017555/mediumFolkenquiz%20Linticket.jpg.jpg",
+   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
+   "tags": "quiz"
   },
   {
    "date": "2027-01-16",
@@ -309,6 +309,18 @@
    "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017624/mediumvokens-lt.jpg.jpg",
    "desc": "Seks improviserende vokalister møter en musiker som live-sampler og manipulerer den allerede utforskende vokalen.",
    "tags": "konsert"
+  },
+  {
+   "date": "2027-01-19",
+   "t": "20:00",
+   "title": "FolkenQuiz - hver tirsdag!",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17556-folkenquiz-hver-tirsdag",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017556/mediumFolkenquiz%20Linticket.jpg.jpg",
+   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
+   "tags": "quiz"
   },
   {
    "date": "2027-01-20",
@@ -335,6 +347,18 @@
    "tags": "konsert"
   },
   {
+   "date": "2027-01-26",
+   "t": "20:00",
+   "title": "FolkenQuiz - hver tirsdag!",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17557-folkenquiz-hver-tirsdag",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017557/mediumFolkenquiz%20Linticket.jpg.jpg",
+   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
+   "tags": "quiz"
+  },
+  {
    "date": "2027-01-27",
    "t": "19:30",
    "title": "Filmklubb: A Time For Drunken Horses (2000)",
@@ -357,6 +381,18 @@
    "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017550/medium02_Brutter-av-CarstenAniksdal-2015_RGB_300dpi.jpg.jpg",
    "desc": "Fredrik og Christian Wallumrød er Brutter. Et dypdykk ned i dekonstruert beatmusikk.",
    "tags": "konsert"
+  },
+  {
+   "date": "2027-02-02",
+   "t": "20:00",
+   "title": "FolkenQuiz - hver tirsdag!",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17558-folkenquiz-hver-tirsdag",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017558/mediumFolkenquiz%20Linticket.jpg.jpg",
+   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
+   "tags": "quiz"
   },
   {
    "date": "2027-02-04",
@@ -383,6 +419,30 @@
    "tags": "konsert"
   },
   {
+   "date": "2027-02-09",
+   "t": "19:00",
+   "title": "Electronica Meetup",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17637-electronica-meetup",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017637/mediummeetup%202025%20uten%20tekst.jpg.jpg",
+   "desc": "",
+   "tags": "annet"
+  },
+  {
+   "date": "2027-02-09",
+   "t": "20:00",
+   "title": "FolkenQuiz - hver tirsdag!",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17559-folkenquiz-hver-tirsdag",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017559/mediumFolkenquiz%20Linticket.jpg.jpg",
+   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
+   "tags": "quiz"
+  },
+  {
    "date": "2027-02-10",
    "t": "19:30",
    "title": "Filmklubb: The Most Precious of Cargoes (2024)",
@@ -407,6 +467,18 @@
    "tags": "comedy"
   },
   {
+   "date": "2027-02-16",
+   "t": "20:00",
+   "title": "FolkenQuiz - hver tirsdag!",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17560-folkenquiz-hver-tirsdag",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017560/mediumFolkenquiz%20Linticket.jpg.jpg",
+   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
+   "tags": "quiz"
+  },
+  {
    "date": "2027-02-19",
    "t": "21:00",
    "title": "2J",
@@ -429,6 +501,18 @@
    "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017290/mediumkakk-lt.jpg.jpg",
    "desc": "Kakkmaddafakka tar Hest 15-turneen til Stavanger og Folken!",
    "tags": "konsert"
+  },
+  {
+   "date": "2027-02-23",
+   "t": "20:00",
+   "title": "FolkenQuiz - hver tirsdag!",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17561-folkenquiz-hver-tirsdag",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017561/mediumFolkenquiz%20Linticket.jpg.jpg",
+   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
+   "tags": "quiz"
   },
   {
    "date": "2027-02-24",
@@ -467,6 +551,18 @@
    "tags": "konsert"
   },
   {
+   "date": "2027-03-02",
+   "t": "20:00",
+   "title": "FolkenQuiz - hver tirsdag!",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17562-folkenquiz-hver-tirsdag",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017562/mediumFolkenquiz%20Linticket.jpg.jpg",
+   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
+   "tags": "quiz"
+  },
+  {
    "date": "2027-03-03",
    "t": "20:00",
    "title": "Morgan Wallen Tribute Band UK + support: Robbie McMinn",
@@ -503,6 +599,18 @@
    "tags": "konsert"
   },
   {
+   "date": "2027-03-09",
+   "t": "20:00",
+   "title": "FolkenQuiz - hver tirsdag!",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17563-folkenquiz-hver-tirsdag",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017563/mediumFolkenquiz%20Linticket.jpg.jpg",
+   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
+   "tags": "quiz"
+  },
+  {
    "date": "2027-03-10",
    "t": "19:30",
    "title": "Filmklubb: I Am Cuba (1964)",
@@ -527,6 +635,18 @@
    "tags": "konsert"
   },
   {
+   "date": "2027-03-16",
+   "t": "20:00",
+   "title": "FolkenQuiz - hver tirsdag!",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17564-folkenquiz-hver-tirsdag",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017564/mediumFolkenquiz%20Linticket.jpg.jpg",
+   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
+   "tags": "quiz"
+  },
+  {
    "date": "2027-03-19",
    "t": "20:00",
    "title": "Stand Up Klubbkveld",
@@ -537,6 +657,30 @@
    "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017514/mediumdefault_file-1794551070.jpg.jpg",
    "desc": "",
    "tags": "comedy"
+  },
+  {
+   "date": "2027-03-23",
+   "t": "20:00",
+   "title": "FolkenQuiz - hver tirsdag!",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17565-folkenquiz-hver-tirsdag",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017565/mediumFolkenquiz%20Linticket.jpg.jpg",
+   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
+   "tags": "quiz"
+  },
+  {
+   "date": "2027-03-30",
+   "t": "20:00",
+   "title": "FolkenQuiz - hver tirsdag!",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17566-folkenquiz-hver-tirsdag",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017566/mediumFolkenquiz%20Linticket.jpg.jpg",
+   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
+   "tags": "quiz"
   },
   {
    "date": "2027-03-31",
@@ -563,6 +707,42 @@
    "tags": "konsert"
   },
   {
+   "date": "2027-04-06",
+   "t": "20:00",
+   "title": "FolkenQuiz - hver tirsdag!",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17567-folkenquiz-hver-tirsdag",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017567/mediumFolkenquiz%20Linticket.jpg.jpg",
+   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
+   "tags": "quiz"
+  },
+  {
+   "date": "2027-04-13",
+   "t": "19:00",
+   "title": "Electronica Meetup",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17638-electronica-meetup",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017638/mediummeetup%202025%20uten%20tekst.jpg.jpg",
+   "desc": "",
+   "tags": "annet"
+  },
+  {
+   "date": "2027-04-13",
+   "t": "20:00",
+   "title": "FolkenQuiz - hver tirsdag!",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17568-folkenquiz-hver-tirsdag",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017568/mediumFolkenquiz%20Linticket.jpg.jpg",
+   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
+   "tags": "quiz"
+  },
+  {
    "date": "2027-04-14",
    "t": "19:30",
    "title": "Filmklubb: Head-On (2004)",
@@ -587,6 +767,18 @@
    "tags": "comedy"
   },
   {
+   "date": "2027-04-20",
+   "t": "20:00",
+   "title": "FolkenQuiz - hver tirsdag!",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17569-folkenquiz-hver-tirsdag",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017569/mediumFolkenquiz%20Linticket.jpg.jpg",
+   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
+   "tags": "quiz"
+  },
+  {
    "date": "2027-04-28",
    "t": "19:30",
    "title": "Filmklubb: The Adventures of Priscilla, Queen of the Desert (1994)",
@@ -597,6 +789,30 @@
    "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017512/mediumprisc-lt.jpg.jpg",
    "desc": "",
    "tags": "film"
+  },
+  {
+   "date": "2027-05-04",
+   "t": "20:00",
+   "title": "FolkenQuiz - hver tirsdag!",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17571-folkenquiz-hver-tirsdag",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017571/mediumFolkenquiz%20Linticket.jpg.jpg",
+   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
+   "tags": "quiz"
+  },
+  {
+   "date": "2027-05-11",
+   "t": "20:00",
+   "title": "FolkenQuiz - hver tirsdag!",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17572-folkenquiz-hver-tirsdag",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017572/mediumFolkenquiz%20Linticket.jpg.jpg",
+   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
+   "tags": "quiz"
   },
   {
    "date": "2027-05-13",
@@ -611,6 +827,30 @@
    "tags": "annet"
   },
   {
+   "date": "2027-05-18",
+   "t": "20:00",
+   "title": "FolkenQuiz - hver tirsdag!",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17573-folkenquiz-hver-tirsdag",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017573/mediumFolkenquiz%20Linticket.jpg.jpg",
+   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
+   "tags": "quiz"
+  },
+  {
+   "date": "2027-05-25",
+   "t": "20:00",
+   "title": "FolkenQuiz - hver tirsdag!",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17574-folkenquiz-hver-tirsdag",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017574/mediumFolkenquiz%20Linticket.jpg.jpg",
+   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
+   "tags": "quiz"
+  },
+  {
    "date": "2027-05-28",
    "t": "20:00",
    "title": "Stand Up Klubbkveld",
@@ -621,6 +861,42 @@
    "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017515/mediumdefault_file-1794466268.jpg.jpg",
    "desc": "",
    "tags": "comedy"
+  },
+  {
+   "date": "2027-06-01",
+   "t": "20:00",
+   "title": "FolkenQuiz - hver tirsdag!",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17575-folkenquiz-hver-tirsdag",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017575/mediumFolkenquiz%20Linticket.jpg.jpg",
+   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
+   "tags": "quiz"
+  },
+  {
+   "date": "2027-06-08",
+   "t": "20:00",
+   "title": "FolkenQuiz - hver tirsdag!",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17576-folkenquiz-hver-tirsdag",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017576/mediumFolkenquiz%20Linticket.jpg.jpg",
+   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
+   "tags": "quiz"
+  },
+  {
+   "date": "2027-06-15",
+   "t": "20:00",
+   "title": "FolkenQuiz - hver tirsdag!",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "annet",
+   "url": "https://www.folken.no/shows/17577-folkenquiz-hver-tirsdag",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017577/mediumFolkenquiz%20Linticket.jpg.jpg",
+   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
+   "tags": "quiz"
   },
   {
    "date": "2028-03-31",
