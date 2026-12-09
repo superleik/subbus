@@ -163,21 +163,33 @@
    "img": "https://images.squarespace-cdn.com/content/v1/67c94eb1d576327f0724405f/1796390582620-LQXOZTZN7D6S80BVXPE2/1.jpg",
    "desc": "Arrangør: Litteraturhuset i Stavanger Billetter kommer!",
    "tags": ""
+  },
+  {
+   "date": "2027-03-12",
+   "t": "16:00",
+   "title": "SAKS - Sakprosafestival 2027",
+   "venue": "Litteraturhuset",
+   "actor": "Stavanger Litteraturhus",
+   "cat": "ord",
+   "url": "https://www.litthusstvg.no/program/5vu9jqoj33pdnlfcqlorxs33oio2nr",
+   "img": "https://images.squarespace-cdn.com/content/v1/67c94eb1d576327f0724405f/1796390889772-35GKZMYN8RR2FAILXAUJ/2.jpg",
+   "desc": "Arrangør:",
+   "tags": ""
+  },
+  {
+   "date": "2027-04-29",
+   "t": "18:00",
+   "title": "Dødens Pubertet 3.0: En litterær opplysningsfestival om overgangsalderen",
+   "venue": "Litteraturhuset",
+   "actor": "Stavanger Litteraturhus",
+   "cat": "ord",
+   "url": "https://www.litthusstvg.no/program/dodens-pubertet-2-0-95fwh",
+   "img": "https://images.squarespace-cdn.com/content/v1/67c94eb1d576327f0724405f/1796812323127-25ZXBT7DVY4HO5EFJAKQ/D%C3%B8dens+Pubertet+%286%29.png",
+   "desc": "Arrangør: Litthusstvg Billetter kommer",
+   "tags": ""
   }
  ],
  "folken": [
-  {
-   "date": "2026-12-08",
-   "t": "19:00",
-   "title": "Julepubkor med Nils Christian Fossdal - UTSOLGT",
-   "venue": "Folken",
-   "actor": "Folken",
-   "cat": "konsert",
-   "url": "https://www.folken.no/shows/17199-julepubkor-med-nils-christian-fossdal-utsolgt",
-   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017199/mediumJulepubkor_krediter_foto_PaI__l_Christensen_Stavanger_Aftenblad.jpg.jpg",
-   "desc": "",
-   "tags": "konsert"
-  },
   {
    "date": "2026-12-09",
    "t": "19:30",
@@ -779,6 +791,18 @@
    "tags": "quiz"
   },
   {
+   "date": "2027-04-27",
+   "t": "20:00",
+   "title": "Harakiri For The Sky (AT)",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "konsert",
+   "url": "https://www.folken.no/shows/17464-harakiri-for-the-sky-at",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017464/mediumHFTS01_2-lt.jpg.jpg",
+   "desc": "Pionerer i post black metal siden 2011.",
+   "tags": "konsert"
+  },
+  {
    "date": "2027-04-28",
    "t": "19:30",
    "title": "Filmklubb: The Adventures of Priscilla, Queen of the Desert (1994)",
@@ -1081,6 +1105,18 @@
    "tags": "electropop"
   },
   {
+   "date": "2027-01-23",
+   "t": "18:30",
+   "title": "Gorrlaus // Garborg-kveld",
+   "venue": "Tou",
+   "actor": "Tou Scene",
+   "cat": "konsert",
+   "url": "https://www.touofficial.com/events/gorrlaus-garborg-kveld/cQ4zFyFzsB",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_kwXUjmvbPk",
+   "desc": "Gorrlaus startar året med Garborg-kveld laurdag 23. januar på Loftet på Tou, i samarbeid med BUL og Garborgdagar. Me markerer Arne Garborg sin fødselsdag og tek opp ein 125 år gamal BUL-tradisjon i Stavanger sentrum med folkemusikk, føredrag, leik og dans. Professor emeritus og garborgkjennar Bjørn ",
+   "tags": "folkemusikk gorrlaus garborg"
+  },
+  {
    "date": "2027-01-30",
    "t": "19:00",
    "title": "Marianne Engebretsen",
@@ -1260,6 +1296,18 @@
    "url": "https://stavangerjazzforum.no/program/bugge-wesseltoft-its-snowing-on-my-piano-2/",
    "img": "https://stavangerjazzforum.no/wp-content/uploads/2026/06/Bugge-Wesseltoft-Snowing-On-My-Piano-aspect-ratio-1200-800.jpg",
    "desc": "520 kr",
+   "tags": "jazz"
+  },
+  {
+   "date": "2027-01-28",
+   "t": "20:00",
+   "title": "Sesongåpning med Sinne Eeg",
+   "venue": "Spor 5",
+   "actor": "Stavanger Jazzforum",
+   "cat": "konsert",
+   "url": "https://stavangerjazzforum.no/program/sesongapning-med-sinne-eeg/",
+   "img": "https://stavangerjazzforum.no/wp-content/uploads/2026/12/sinne-eeg-2-aspect-ratio-1200-800-1024x683.jpg",
+   "desc": "380 kr",
    "tags": "jazz"
   },
   {
