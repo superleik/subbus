@@ -52,7 +52,11 @@ jobs:
           git config user.name "subbus-bot"
           git config user.email "subbus-bot@users.noreply.github.com"
           git add data/
-          git diff --cached --quiet || git commit -m "oppdater data" && git push
+          if ! git diff --cached --quiet; then
+            git commit -m "oppdater data"
+            git pull --rebase -X theirs origin main   # ferske data vinner hvis noe annet er pushet i mellomtiden
+            git push
+          fi
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
