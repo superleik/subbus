@@ -1201,6 +1201,18 @@
    "tags": "andre standup humor"
   },
   {
+   "date": "2027-05-08",
+   "t": "13:00",
+   "title": "Alt for barna",
+   "venue": "Tou",
+   "actor": "Tou Scene",
+   "cat": "annet",
+   "url": "https://www.touofficial.com/events/alt-for-barna/jaJvTjpUvM",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_Gh6pJ2aFf",
+   "desc": "Velkommen til ALT FOR BARNA, en familiedag på Tou lørdag 08. mai kl. 13.00 - 16.00. Arrangementet er gratis!",
+   "tags": "barn familie nærmiljø"
+  },
+  {
    "date": "2027-05-23",
    "t": "13:00",
    "title": "Internasjonal kulturdag",
@@ -1320,6 +1332,18 @@
    "url": "https://stavangerjazzforum.no/program/the-red-barn-bjorn-tomren/",
    "img": "https://stavangerjazzforum.no/wp-content/uploads/2026/11/The-Red-Barn-aspect-ratio-1200-800-1024x683.jpeg",
    "desc": "300 kr",
+   "tags": "jazz"
+  },
+  {
+   "date": "2027-04-22",
+   "t": "20:00",
+   "title": "Kurt Rosenwinkel trio (US)",
+   "venue": "Spor 5",
+   "actor": "Stavanger Jazzforum",
+   "cat": "konsert",
+   "url": "https://stavangerjazzforum.no/program/kurt-rosenwinkel-trio-us/",
+   "img": "https://stavangerjazzforum.no/wp-content/uploads/2026/12/Kurt_Rosenwinkel_byMarcoPreikschat-1.webp",
+   "desc": "375 kr",
    "tags": "jazz"
   }
  ],
