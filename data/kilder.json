@@ -105,30 +105,6 @@
  ],
  "litteraturhuset": [
   {
-   "date": "2026-12-09",
-   "t": "19:00",
-   "title": "Nobelprisane 2026 forklart for folk flest",
-   "venue": "Litteraturhuset",
-   "actor": "Stavanger Litteraturhus",
-   "cat": "ord",
-   "url": "https://www.litthusstvg.no/program/nobelprisane-2026-forklart-for-folk-flest-",
-   "img": "https://images.squarespace-cdn.com/content/v1/67c94eb1d576327f0724405f/1762518754398-AVY961O85ARF2987FMZL/Nobelprisen+II_liten.jpg",
-   "desc": "Arrangør: Universitetet i Stavanger Arrangementet er gratis",
-   "tags": ""
-  },
-  {
-   "date": "2026-12-10",
-   "t": "19:00",
-   "title": "Halvliter med Kunnskap: Kneecap",
-   "venue": "Litteraturhuset",
-   "actor": "Stavanger Litteraturhus",
-   "cat": "ord",
-   "url": "https://www.litthusstvg.no/program/halvliter-med-kunnskap-kneecap",
-   "img": "https://images.squarespace-cdn.com/content/v1/67c94eb1d576327f0724405f/1795081491446-FSWG7IERTRCFJF0BAJB6/Kneecap+frida+fliflet+fb+%281%29.jpg",
-   "desc": "Arrangør: Ungt Programråd Litteraturhuset Kjøp billett",
-   "tags": ""
-  },
-  {
    "date": "2026-12-15",
    "t": "19:00",
    "title": "Revolusjon og radikalitet fra Bergen: Erlend Nødtvedt, Sofie Marhaug og Mimir Kristianson",
@@ -190,30 +166,6 @@
   }
  ],
  "folken": [
-  {
-   "date": "2026-12-09",
-   "t": "19:30",
-   "title": "Filmklubb: Jodorowsky's Dune (France/China, 2014)",
-   "venue": "Folken",
-   "actor": "Folken",
-   "cat": "film",
-   "url": "https://www.folken.no/shows/17186-filmklubb-jodorowskys-dune-france-china-214",
-   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017186/medium08-lt.jpg.jpg",
-   "desc": "",
-   "tags": "film"
-  },
-  {
-   "date": "2026-12-09",
-   "t": "20:00",
-   "title": "Standup i Grottene hver onsdag",
-   "venue": "Folken",
-   "actor": "Folken",
-   "cat": "scene",
-   "url": "https://www.folken.no/shows/17240-standup-i-grottene-hver-onsdag",
-   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017240/mediumGrottene-Folken.jpg.jpg",
-   "desc": "\"De nyaste gjør sitt besta, og de beste gjør sitt nyaste!\"",
-   "tags": "comedy"
-  },
   {
    "date": "2026-12-11",
    "t": "20:00",
@@ -468,6 +420,18 @@
   },
   {
    "date": "2027-02-12",
+   "t": "19:00",
+   "title": "Angerfestivalen 2027: Forgotten King, Livsvegring, Ratnip, Svart Hav, Zebulon",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "konsert",
+   "url": "https://www.folken.no/shows/17538-angerfestivalen-227-forgotten-king-livsvegring-ratnip-svart-hav-zebulon",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017538/mediumanger.lt.jpg.jpg",
+   "desc": "Ein profittlaus DIY-festival som skal få både nye og gamle lokale doomband opp på scena.",
+   "tags": "konsert"
+  },
+  {
+   "date": "2027-02-12",
    "t": "20:00",
    "title": "Stand Up Klubbkveld",
    "venue": "Folken",
@@ -681,6 +645,18 @@
    "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017565/mediumFolkenquiz%20Linticket.jpg.jpg",
    "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
    "tags": "quiz"
+  },
+  {
+   "date": "2027-03-26",
+   "t": "20:00",
+   "title": "Purified In Blood + Lifesick (DK) + Split (DK)",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "konsert",
+   "url": "https://www.folken.no/shows/17420-purified-in-blood--lifesick-dk--split-dk",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017420/mediumpib-lt.jpg.jpg",
+   "desc": "Tungfredag på Folken!",
+   "tags": "konsert"
   },
   {
    "date": "2027-03-30",
@@ -949,18 +925,6 @@
  ],
  "tou": [
   {
-   "date": "2026-12-10",
-   "t": "17:00",
-   "title": "Nabolagsquiz med Øydis – Jule Edition",
-   "venue": "Tou",
-   "actor": "Tou Scene",
-   "cat": "annet",
-   "url": "https://www.touofficial.com/events/nabolagsquiz-med-ydis-jule-edition/Mo0a2YrLkH",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_37hw78_7K",
-   "desc": "Julequiz på Ry! 🎄Nabolagsquiz med en aldri så liten julevri! Øydis Rake Hegg er tilbake med spørsmål fra øverste hylle, denne gangen med både julete kunnskapsspørsmål og julemusikk på menyen.",
-   "tags": "quiz pub-quiz"
-  },
-  {
    "date": "2026-12-11",
    "t": "19:00",
    "title": "Inni (nummer 2)",
@@ -983,6 +947,18 @@
    "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_wExD7ZhXe",
    "desc": "INNI (nummer 2) handlar om Pål og Geir, to litt for gamle gutar som har gitt opp å kjempa mot forfallet. No har Geir flytta inn med ein kjærast, og har for fyrste gong på mange år noko å tapa. Pål er att åleine, og det kan vel ikkje vera rettvist at berre han skal sitta att i driten?",
    "tags": "teater scenekunst"
+  },
+  {
+   "date": "2026-12-16",
+   "t": "19:00",
+   "title": "Benum & Johannessen - Julekonsert",
+   "venue": "Tou",
+   "actor": "Tou Scene",
+   "cat": "konsert",
+   "url": "https://www.touofficial.com/events/benum-johannessen-julekonsert/POKI5m8JGn",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_80I-DIBxa",
+   "desc": "Onsdag 16. desember inviteres du til julekonsert på Øst med Magnus Benum på saksofon og Erlend Johannessen på keyboard. På programmet står både klassiske julefavoritter og norske julesanger.  \n  \nTa turen innom, finn deg noe godt i glasset og nyt litt levende julemusikk hos oss.  \n Gratis inngang! 🎄",
+   "tags": "julekonsert jazz øst"
   },
   {
    "date": "2026-12-17",
@@ -1112,7 +1088,7 @@
    "actor": "Tou Scene",
    "cat": "konsert",
    "url": "https://www.touofficial.com/events/gorrlaus-garborg-kveld/cQ4zFyFzsB",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_kwXUjmvbPk",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_qZ0LtV4nr",
    "desc": "Gorrlaus startar året med Garborg-kveld laurdag 23. januar på Loftet på Tou, i samarbeid med BUL og Garborgdagar. Me markerer Arne Garborg sin fødselsdag og tek opp ein 125 år gamal BUL-tradisjon i Stavanger sentrum med folkemusikk, føredrag, leik og dans. Professor emeritus og garborgkjennar Bjørn ",
    "tags": "folkemusikk gorrlaus garborg"
   },
