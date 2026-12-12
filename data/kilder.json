@@ -1,7 +1,7 @@
 {
  "risk": [
   {
-   "date": "2026-10-12",
+   "date": "2027-10-12",
    "t": "",
    "title": "iteration IV (for Allen) / Findlay//Sandsmark",
    "venue": "RISK",
@@ -166,30 +166,6 @@
   }
  ],
  "folken": [
-  {
-   "date": "2026-12-11",
-   "t": "20:00",
-   "title": "Improshow",
-   "venue": "Folken",
-   "actor": "Folken",
-   "cat": "scene",
-   "url": "https://www.folken.no/shows/17296-improshow",
-   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017296/mediumImproshow-lt.jpg.jpg",
-   "desc": "Dette er kvelden der alt kan skje og ingenting er planlagt. Null manus. Bare raw kreativitet og latter på steroider.",
-   "tags": "teater"
-  },
-  {
-   "date": "2026-12-11",
-   "t": "21:00",
-   "title": "Seigmen - UTSOLGT!",
-   "venue": "Folken",
-   "actor": "Folken",
-   "cat": "konsert",
-   "url": "https://www.folken.no/shows/16984-seigmen-utsolgt",
-   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000016984/mediumSEIG-FRE.jpg.jpg",
-   "desc": "",
-   "tags": "konsert"
-  },
   {
    "date": "2026-12-12",
    "t": "21:00",
