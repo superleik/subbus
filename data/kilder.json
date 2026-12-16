@@ -647,6 +647,18 @@
    "tags": "quiz"
   },
   {
+   "date": "2027-04-07",
+   "t": "20:00",
+   "title": "Sofie Birch (DK)",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "konsert",
+   "url": "https://www.folken.no/shows/17475-sofie-birch-dk",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017475/mediumsofiebirch-lt.jpg.jpg",
+   "desc": "Dansk ambient på sitt mest sansbare. Sofie Birch lager lydlandskap av feltopptak, synth og stemme.",
+   "tags": "konsert"
+  },
+  {
    "date": "2027-04-13",
    "t": "19:00",
    "title": "Electronica Meetup",
@@ -1019,6 +1031,18 @@
    "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_7uM1l9DC1",
    "desc": "Marianne Engebretsen slapp albumet Sentimental Sparks denne høsten. Laget mellom flytteesker, klesvask, malekoster og barnehagelevering er resultatet et 11-sporsalbum som uten tvil har truffet en nerve hos hennes stadig voksende publikum.   \n  \nPlata fikk terningkast fem av Nettavisen, og Hammerø sk",
    "tags": "konsert loftet"
+  },
+  {
+   "date": "2027-01-30",
+   "t": "22:00",
+   "title": "Maskindans 29#",
+   "venue": "Tou",
+   "actor": "Tou Scene",
+   "cat": "annet",
+   "url": "https://www.touofficial.com/events/maskindans-29/82oxfB1niO",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_fOmUyQyCed",
+   "desc": "Lørdag 30. januar inviterer Tou og Perkapella tilbake til Maskinhallen for en ny runde med tunge rytmer og klubbmusikk til langt ut på natten.",
+   "tags": "club dj maskindans"
   },
   {
    "date": "2027-01-31",
