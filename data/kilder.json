@@ -25,7 +25,7 @@
    "tags": ""
   },
   {
-   "date": "2026-10-15",
+   "date": "2027-10-15",
    "t": "",
    "title": "All you have to do is die / Mette Edvardsen",
    "venue": "RISK",
@@ -37,7 +37,7 @@
    "tags": ""
   },
   {
-   "date": "2026-10-16",
+   "date": "2027-10-16",
    "t": "",
    "title": "Гільдеґарда (Hildegard) / Heinali & Andriana-Yaroslava Saienko / and Eivind Stornes Gjertsen",
    "venue": "RISK",
@@ -105,18 +105,6 @@
  ],
  "litteraturhuset": [
   {
-   "date": "2026-12-15",
-   "t": "19:00",
-   "title": "Revolusjon og radikalitet fra Bergen: Erlend Nødtvedt, Sofie Marhaug og Mimir Kristianson",
-   "venue": "Litteraturhuset",
-   "actor": "Stavanger Litteraturhus",
-   "cat": "ord",
-   "url": "https://www.litthusstvg.no/program/roman-revolusjon-og-radikalitet-fra-bergen-erlend-ndtvedt-sofie-marhaug-og-mimir-kristianson",
-   "img": "https://images.squarespace-cdn.com/content/v1/67c94eb1d576327f0724405f/b91beddb-66bf-4806-ab6c-fb46156fc533/Borgen+arr+nettside.jpg",
-   "desc": "Arrangør: Litteraturhuset i Stavanger Kjøp billett",
-   "tags": ""
-  },
-  {
    "date": "2027-01-20",
    "t": "19:00",
    "title": "Pubkor",
@@ -166,18 +154,6 @@
   }
  ],
  "folken": [
-  {
-   "date": "2026-12-15",
-   "t": "20:00",
-   "title": "FolkenQuiz - hver tirsdag!",
-   "venue": "Folken",
-   "actor": "Folken",
-   "cat": "annet",
-   "url": "https://www.folken.no/shows/17222-folkenquiz-hver-tirsdag",
-   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017222/mediumFolkenquiz%20Linticket.jpg.jpg",
-   "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
-   "tags": "quiz"
-  },
   {
    "date": "2026-12-16",
    "t": "20:00",
@@ -1093,6 +1069,18 @@
    "tags": "rock konsert theclumps"
   },
   {
+   "date": "2027-03-06",
+   "t": "17:30",
+   "title": "ISJE DIN BITSJ! - en kvinnedagsmarkering 2027",
+   "venue": "Tou",
+   "actor": "Tou Scene",
+   "cat": "annet",
+   "url": "https://www.touofficial.com/events/isje-din-bitsj-en-kvinnedagsmarkering-2027/a2AhW7IXFC",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_ELclwCvEM",
+   "desc": "ISJE DIN BITSJ!- en kvinnedagsmarkering 2027 Lørdag 6. mars, i Maskinhallen på Tou - save the date! Artister og program slippes fortløpende. ",
+   "tags": "kvinnedagen uflakks"
+  },
+  {
    "date": "2027-03-07",
    "t": "18:00",
    "title": "Insimul: Aequilibria",
@@ -1236,6 +1224,18 @@
    "url": "https://stavangerjazzforum.no/program/sesongapning-med-sinne-eeg/",
    "img": "https://stavangerjazzforum.no/wp-content/uploads/2026/12/sinne-eeg-2-aspect-ratio-1200-800-1024x683.jpg",
    "desc": "380 kr",
+   "tags": "jazz"
+  },
+  {
+   "date": "2027-02-11",
+   "t": "20:00",
+   "title": "Marte Eberson med band – til minne om Radka Toneff",
+   "venue": "Spor 5",
+   "actor": "Stavanger Jazzforum",
+   "cat": "konsert",
+   "url": "https://stavangerjazzforum.no/program/marte-eberson-med-band-til-minne-om-radka-toneff/",
+   "img": "https://stavangerjazzforum.no/wp-content/uploads/2026/12/Marthe-Eberson-aspect-ratio-1200-800-1024x683.png",
+   "desc": "365 kr",
    "tags": "jazz"
   },
   {
