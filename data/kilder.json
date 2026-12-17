@@ -117,6 +117,18 @@
    "tags": ""
   },
   {
+   "date": "2027-01-19",
+   "t": "19:00",
+   "title": "Prosalong: Andreas Liebe Delsett - Kapp det gode håp",
+   "venue": "Litteraturhuset",
+   "actor": "Stavanger Litteraturhus",
+   "cat": "ord",
+   "url": "https://www.litthusstvg.no/program/prosalong-andreas-liebe-delsett-kapp-det-gode-hp",
+   "img": "https://images.squarespace-cdn.com/content/v1/67c94eb1d576327f0724405f/afce1448-cbac-48f8-9be6-1ad8ac7fdd98/Prosalong+januar.jpg",
+   "desc": "Arrangør: NFFO og Litteraturhuset i Stavanger B illetter",
+   "tags": ""
+  },
+  {
    "date": "2027-01-20",
    "t": "19:00",
    "title": "Pubkor",
@@ -155,13 +167,13 @@
   {
    "date": "2027-03-12",
    "t": "16:00",
-   "title": "SAKS - Sakprosafestival 2027",
+   "title": "SAKS - Sakprosafestivalen i Stavanger 2027",
    "venue": "Litteraturhuset",
    "actor": "Stavanger Litteraturhus",
    "cat": "ord",
-   "url": "https://www.litthusstvg.no/program/5vu9jqoj33pdnlfcqlorxs33oio2nr",
-   "img": "https://images.squarespace-cdn.com/content/v1/67c94eb1d576327f0724405f/1796390889772-35GKZMYN8RR2FAILXAUJ/2.jpg",
-   "desc": "Arrangør:",
+   "url": "https://www.litthusstvg.no/program/sakprosafestivalen-i-stavanger-2027",
+   "img": "https://images.squarespace-cdn.com/content/v1/67c94eb1d576327f0724405f/a6e92b33-25de-4a74-9ab5-844f42fdda4c/Saks+oppdatert+skrift+%283%29.jpg",
+   "desc": "Arrangør: NFFO og Litteraturhuset i Stavanger Festivalpass",
    "tags": ""
   },
   {
@@ -173,7 +185,7 @@
    "cat": "ord",
    "url": "https://www.litthusstvg.no/program/dodens-pubertet-2-0-95fwh",
    "img": "https://images.squarespace-cdn.com/content/v1/67c94eb1d576327f0724405f/1796812323127-25ZXBT7DVY4HO5EFJAKQ/D%C3%B8dens+Pubertet+%286%29.png",
-   "desc": "Arrangør: Litthusstvg Billetter kommer",
+   "desc": "Arrangør: Litthusstvg Festivalpassǃ",
    "tags": ""
   }
  ],
@@ -193,11 +205,11 @@
   {
    "date": "2026-12-19",
    "t": "21:00",
-   "title": "Ingenting",
+   "title": "Ingenting + support: FYK",
    "venue": "Folken",
    "actor": "Folken",
    "cat": "konsert",
-   "url": "https://www.folken.no/shows/17022-ingenting",
+   "url": "https://www.folken.no/shows/17022-ingenting--support-fyk",
    "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017022/mediumingenting-lt.jpg.jpg",
    "desc": "Ingenting er en av Sandnes sine store merkevarer og fast inventar på Folken siden begynnelsen og leverer fortsatt befriende, upretensiøst rock.",
    "tags": "konsert"
@@ -213,6 +225,66 @@
    "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017555/mediumFolkenquiz%20Linticket.jpg.jpg",
    "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
    "tags": "quiz"
+  },
+  {
+   "date": "2027-01-13",
+   "t": "19:00",
+   "title": "BATS: The Emperor's New Clothes: The Kingdom of Glimmerfjord",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "scene",
+   "url": "https://www.folken.no/shows/17651-bats-the-emperors-new-clothes-the-kingdom-of-glimmerfjord",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017651/mediumbats27.jpg.jpg",
+   "desc": "Panto in the British tradition where the audience shouts back. You boo the villain, cheer the heroes and shout the truth. Nobody will hush you. You will be given jobs.",
+   "tags": "teater"
+  },
+  {
+   "date": "2027-01-14",
+   "t": "19:00",
+   "title": "BATS: The Emperor's New Clothes: The Kingdom of Glimmerfjord",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "scene",
+   "url": "https://www.folken.no/shows/17653-bats-the-emperors-new-clothes-the-kingdom-of-glimmerfjord",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017653/mediumbats27.jpg.jpg",
+   "desc": "Panto in the British tradition where the audience shouts back. You boo the villain, cheer the heroes and shout the truth. Nobody will hush you. You will be given jobs.",
+   "tags": "teater"
+  },
+  {
+   "date": "2027-01-15",
+   "t": "19:00",
+   "title": "BATS: The Emperor's New Clothes: The Kingdom of Glimmerfjord",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "scene",
+   "url": "https://www.folken.no/shows/17654-bats-the-emperors-new-clothes-the-kingdom-of-glimmerfjord",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017654/mediumbats27.jpg.jpg",
+   "desc": "Panto in the British tradition where the audience shouts back. You boo the villain, cheer the heroes and shout the truth. Nobody will hush you. You will be given jobs.",
+   "tags": "teater"
+  },
+  {
+   "date": "2027-01-16",
+   "t": "14:30",
+   "title": "BATS: The Emperor's New Clothes: The Kingdom of Glimmerfjord",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "scene",
+   "url": "https://www.folken.no/shows/17655-bats-the-emperors-new-clothes-the-kingdom-of-glimmerfjord",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017655/mediumbats27.jpg.jpg",
+   "desc": "Panto in the British tradition where the audience shouts back. You boo the villain, cheer the heroes and shout the truth. Nobody will hush you. You will be given jobs.",
+   "tags": "teater"
+  },
+  {
+   "date": "2027-01-16",
+   "t": "19:00",
+   "title": "BATS: The Emperor's New Clothes: The Kingdom of Glimmerfjord",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "scene",
+   "url": "https://www.folken.no/shows/17652-bats-the-emperors-new-clothes-the-kingdom-of-glimmerfjord",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017652/mediumbats27.jpg.jpg",
+   "desc": "Panto in the British tradition where the audience shouts back. You boo the villain, cheer the heroes and shout the truth. Nobody will hush you. You will be given jobs.",
+   "tags": "teater"
   },
   {
    "date": "2027-01-16",
@@ -416,6 +488,18 @@
    "url": "https://www.folken.no/shows/17582-2j",
    "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017582/mediumFoto__x3a_%20Stig%20Buvarp.jpg.jpg",
    "desc": "Du satser på deg selv før du vet om det går, og finner ut av resten underveis.",
+   "tags": "konsert"
+  },
+  {
+   "date": "2027-02-20",
+   "t": "21:00",
+   "title": "Våde",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "konsert",
+   "url": "https://www.folken.no/shows/17458-vaade",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017458/mediumVA_DE%202027%20-%20Facebook%20banner.jpg.jpg",
+   "desc": "Teknisk presisjon fra trash- og dødsmetall i møte med svartmetallens intensitet og melankoli.",
    "tags": "konsert"
   },
   {
@@ -888,42 +972,6 @@
   }
  ],
  "tou": [
-  {
-   "date": "2026-12-17",
-   "t": "17:00",
-   "title": "Julemusikkbingo på Ry",
-   "venue": "Tou",
-   "actor": "Tou Scene",
-   "cat": "annet",
-   "url": "https://www.touofficial.com/events/julemusikkbingo-p-ry/ty1s5DN49d",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_ilEg4X58b",
-   "desc": "Vi inviterer til julemusikkbingo på Ry! Denne gangen bytter vi ut sangene med juleklassikere, og lover en kveld fylt med kjente og mindre kjente julelåter.",
-   "tags": "quiz ry"
-  },
-  {
-   "date": "2026-12-17",
-   "t": "18:00",
-   "title": "Mongoland filmvisning",
-   "venue": "Tou",
-   "actor": "Tou Scene",
-   "cat": "annet",
-   "url": "https://www.touofficial.com/events/mongoland-filmvisning/VMBMgVllad",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_SSTn4kruD",
-   "desc": "Lenge leve Mongoland! Klassikeren som satte Stavanger på filmkartet fyller hele 25 år.  ",
-   "tags": "film"
-  },
-  {
-   "date": "2026-12-17",
-   "t": "20:00",
-   "title": "Mongoland filmvisning",
-   "venue": "Tou",
-   "actor": "Tou Scene",
-   "cat": "annet",
-   "url": "https://www.touofficial.com/events/mongoland-filmvisning/DsBlpRsp3s",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_1GP7bfmG0",
-   "desc": "Lenge leve Mongoland! Klassikeren som satte Stavanger på filmkartet fyller hele 25 år.  ",
-   "tags": "film"
-  },
   {
    "date": "2026-12-18",
    "t": "15:30",
