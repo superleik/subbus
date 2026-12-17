@@ -49,7 +49,7 @@
    "tags": ""
   },
   {
-   "date": "2026-10-17",
+   "date": "2027-10-17",
    "t": "",
    "title": "1+1+1 / Film + Music + Dance with Pål Asle Pettersen and Oda Olivia Øverbø Lindegård",
    "venue": "RISK",
@@ -105,6 +105,18 @@
  ],
  "litteraturhuset": [
   {
+   "date": "2027-01-07",
+   "t": "19:00",
+   "title": "UMBRA - et dikt, med Øyvind Rimbereid",
+   "venue": "Litteraturhuset",
+   "actor": "Stavanger Litteraturhus",
+   "cat": "ord",
+   "url": "https://www.litthusstvg.no/program/umbra-et-dikt-med-oyvind-rimbereid",
+   "img": "https://images.squarespace-cdn.com/content/v1/67c94eb1d576327f0724405f/51611470-27d6-4c42-a3bb-8f83d2a3f630/umbra.jpg",
+   "desc": "Arrangør: Litteraturhuset i Stavanger Billetter",
+   "tags": ""
+  },
+  {
    "date": "2027-01-20",
    "t": "19:00",
    "title": "Pubkor",
@@ -114,6 +126,18 @@
    "url": "https://www.litthusstvg.no/program/misrcwk8tcb8l0mpk8hn77u1qamc16",
    "img": "https://images.squarespace-cdn.com/content/v1/67c94eb1d576327f0724405f/1791211965982-15QH9EOH0ELODV637YYB/783673657_984759187951023_2539783176264574962_n.jpg",
    "desc": "Arrangør: Nils Christian Fossdal og Litteraturhuset i Stavanger Kjøp billett",
+   "tags": ""
+  },
+  {
+   "date": "2027-01-29",
+   "t": "19:00",
+   "title": "Før og nå. Gunnar og Johan vurderer framskrittet",
+   "venue": "Litteraturhuset",
+   "actor": "Stavanger Litteraturhus",
+   "cat": "ord",
+   "url": "https://www.litthusstvg.no/program/fr-og-n-gunnar-og-johan-vurderer-framskrittet",
+   "img": "https://images.squarespace-cdn.com/content/v1/67c94eb1d576327f0724405f/46e46a5a-0a11-43a2-9ec9-553c30ee2ad6/512945DE-5304-4067-B3BB-741513051E38-IMG_1271.jpeg",
+   "desc": "Arrangør: Gunnar Roalkvam og Johan Egdetveit Billetter",
    "tags": ""
   },
   {
