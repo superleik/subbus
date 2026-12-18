@@ -125,7 +125,7 @@
    "cat": "ord",
    "url": "https://www.litthusstvg.no/program/prosalong-andreas-liebe-delsett-kapp-det-gode-hp",
    "img": "https://images.squarespace-cdn.com/content/v1/67c94eb1d576327f0724405f/afce1448-cbac-48f8-9be6-1ad8ac7fdd98/Prosalong+januar.jpg",
-   "desc": "Arrangør: NFFO og Litteraturhuset i Stavanger B illetter",
+   "desc": "Arrangør: NFFO og Litteraturhuset i Stavanger Billetter",
    "tags": ""
   },
   {
@@ -138,6 +138,18 @@
    "url": "https://www.litthusstvg.no/program/misrcwk8tcb8l0mpk8hn77u1qamc16",
    "img": "https://images.squarespace-cdn.com/content/v1/67c94eb1d576327f0724405f/1791211965982-15QH9EOH0ELODV637YYB/783673657_984759187951023_2539783176264574962_n.jpg",
    "desc": "Arrangør: Nils Christian Fossdal og Litteraturhuset i Stavanger Kjøp billett",
+   "tags": ""
+  },
+  {
+   "date": "2027-01-27",
+   "t": "19:00",
+   "title": "Hvordan forstå kjønn?",
+   "venue": "Litteraturhuset",
+   "actor": "Stavanger Litteraturhus",
+   "cat": "ord",
+   "url": "https://www.litthusstvg.no/program/hvordan-forst-kjnn",
+   "img": "https://images.squarespace-cdn.com/content/v1/67c94eb1d576327f0724405f/11dbeb0e-e048-4f02-8b89-e22ea478af41/hvordan+forst%C3%A5+kj%C3%B8nn_.jpg",
+   "desc": "Arrangør: Universitetet i Stavanger og Litthusstvg Billetter",
    "tags": ""
   },
   {
@@ -234,7 +246,7 @@
    "actor": "Folken",
    "cat": "scene",
    "url": "https://www.folken.no/shows/17651-bats-the-emperors-new-clothes-the-kingdom-of-glimmerfjord",
-   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017651/mediumbats27.jpg.jpg",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017651/medium1000060788.jpg.jpg",
    "desc": "Panto in the British tradition where the audience shouts back. You boo the villain, cheer the heroes and shout the truth. Nobody will hush you. You will be given jobs.",
    "tags": "teater"
   },
@@ -246,7 +258,7 @@
    "actor": "Folken",
    "cat": "scene",
    "url": "https://www.folken.no/shows/17653-bats-the-emperors-new-clothes-the-kingdom-of-glimmerfjord",
-   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017653/mediumbats27.jpg.jpg",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017653/medium1000060788.jpg.jpg",
    "desc": "Panto in the British tradition where the audience shouts back. You boo the villain, cheer the heroes and shout the truth. Nobody will hush you. You will be given jobs.",
    "tags": "teater"
   },
@@ -258,7 +270,7 @@
    "actor": "Folken",
    "cat": "scene",
    "url": "https://www.folken.no/shows/17654-bats-the-emperors-new-clothes-the-kingdom-of-glimmerfjord",
-   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017654/mediumbats27.jpg.jpg",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017654/medium1000060788.jpg.jpg",
    "desc": "Panto in the British tradition where the audience shouts back. You boo the villain, cheer the heroes and shout the truth. Nobody will hush you. You will be given jobs.",
    "tags": "teater"
   },
@@ -270,7 +282,7 @@
    "actor": "Folken",
    "cat": "scene",
    "url": "https://www.folken.no/shows/17655-bats-the-emperors-new-clothes-the-kingdom-of-glimmerfjord",
-   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017655/mediumbats27.jpg.jpg",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017655/medium1000060788.jpg.jpg",
    "desc": "Panto in the British tradition where the audience shouts back. You boo the villain, cheer the heroes and shout the truth. Nobody will hush you. You will be given jobs.",
    "tags": "teater"
   },
@@ -282,7 +294,7 @@
    "actor": "Folken",
    "cat": "scene",
    "url": "https://www.folken.no/shows/17652-bats-the-emperors-new-clothes-the-kingdom-of-glimmerfjord",
-   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017652/mediumbats27.jpg.jpg",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017652/medium1000060788.jpg.jpg",
    "desc": "Panto in the British tradition where the audience shouts back. You boo the villain, cheer the heroes and shout the truth. Nobody will hush you. You will be given jobs.",
    "tags": "teater"
   },
@@ -972,42 +984,6 @@
   }
  ],
  "tou": [
-  {
-   "date": "2026-12-18",
-   "t": "15:30",
-   "title": "Mongoland filmvisning",
-   "venue": "Tou",
-   "actor": "Tou Scene",
-   "cat": "annet",
-   "url": "https://www.touofficial.com/events/mongoland-filmvisning/2hMKhE7KFZ",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_8WveoBDWr",
-   "desc": "Lenge leve Mongoland! Klassikeren som satte Stavanger på filmkartet fyller hele 25 år.  ",
-   "tags": "film"
-  },
-  {
-   "date": "2026-12-18",
-   "t": "18:00",
-   "title": "Mongoland filmvisning",
-   "venue": "Tou",
-   "actor": "Tou Scene",
-   "cat": "annet",
-   "url": "https://www.touofficial.com/events/mongoland-filmvisning/jwUkyHw9Bu",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_8WveoBDWr",
-   "desc": "Lenge leve Mongoland! Klassikeren som satte Stavanger på filmkartet fyller hele 25 år.  ",
-   "tags": "film"
-  },
-  {
-   "date": "2026-12-18",
-   "t": "20:00",
-   "title": "Mongoland filmvisning",
-   "venue": "Tou",
-   "actor": "Tou Scene",
-   "cat": "annet",
-   "url": "https://www.touofficial.com/events/mongoland-filmvisning/b3uStfEC6K",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_9bUfL7jX5",
-   "desc": "Lenge leve Mongoland! Klassikeren som satte Stavanger på filmkartet fyller hele 25 år.  ",
-   "tags": "film"
-  },
   {
    "date": "2026-12-19",
    "t": "17:30",
