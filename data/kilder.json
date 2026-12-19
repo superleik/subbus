@@ -203,18 +203,6 @@
  ],
  "folken": [
   {
-   "date": "2026-12-18",
-   "t": "20:00",
-   "title": "Kitchen Orchestra",
-   "venue": "Folken",
-   "actor": "Folken",
-   "cat": "konsert",
-   "url": "https://www.folken.no/shows/17015-kitchen-orchestra",
-   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017015/mediumKitchenOrchestra_Jul_Tord_F_Paulsen_39.jpg.jpg",
-   "desc": "Stavangers eget Kitchen Orchestra inviterer til den tradisjonsrike, utradisjonelle julekonserten!",
-   "tags": "konsert"
-  },
-  {
    "date": "2026-12-19",
    "t": "21:00",
    "title": "Ingenting + support: FYK",
@@ -1238,30 +1226,6 @@
   }
  ],
  "jazzforum": [
-  {
-   "date": "2026-12-08",
-   "t": "20:00",
-   "title": "Julekonsert med Bjergsted jazzensemble med gjester",
-   "venue": "Spor 5",
-   "actor": "Stavanger Jazzforum",
-   "cat": "konsert",
-   "url": "https://stavangerjazzforum.no/program/julekonsert-med-bjergsted-jazzensemble-med-gjester/",
-   "img": "https://stavangerjazzforum.no/wp-content/uploads/2026/08/Bjergsted-jazzensemble-julekonsert-2023-aspect-ratio-1200-800-1024x683.jpg",
-   "desc": "270 kr",
-   "tags": "jazz"
-  },
-  {
-   "date": "2026-12-18",
-   "t": "20:00",
-   "title": "Bugge Wesseltoft: It’s Snowing on My Piano",
-   "venue": "Stavanger konserthus - Fartein Valen salen",
-   "actor": "Stavanger Jazzforum",
-   "cat": "konsert",
-   "url": "https://stavangerjazzforum.no/program/bugge-wesseltoft-its-snowing-on-my-piano-2/",
-   "img": "https://stavangerjazzforum.no/wp-content/uploads/2026/06/Bugge-Wesseltoft-Snowing-On-My-Piano-aspect-ratio-1200-800.jpg",
-   "desc": "520 kr",
-   "tags": "jazz"
-  },
   {
    "date": "2027-01-28",
    "t": "20:00",
