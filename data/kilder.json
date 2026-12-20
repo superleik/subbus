@@ -203,18 +203,6 @@
  ],
  "folken": [
   {
-   "date": "2026-12-19",
-   "t": "21:00",
-   "title": "Ingenting + support: FYK",
-   "venue": "Folken",
-   "actor": "Folken",
-   "cat": "konsert",
-   "url": "https://www.folken.no/shows/17022-ingenting--support-fyk",
-   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017022/mediumingenting-lt.jpg.jpg",
-   "desc": "Ingenting er en av Sandnes sine store merkevarer og fast inventar på Folken siden begynnelsen og leverer fortsatt befriende, upretensiøst rock.",
-   "tags": "konsert"
-  },
-  {
    "date": "2027-01-12",
    "t": "20:00",
    "title": "FolkenQuiz - hver tirsdag!",
@@ -972,18 +960,6 @@
   }
  ],
  "tou": [
-  {
-   "date": "2026-12-19",
-   "t": "17:30",
-   "title": "Mongoland 25 år: Filmvisning og feiring!",
-   "venue": "Tou",
-   "actor": "Tou Scene",
-   "cat": "annet",
-   "url": "https://www.touofficial.com/events/mongoland-25-r-filmvisning-og-feiring/RFEezybsGx",
-   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_wq8z6ZoSL",
-   "desc": "Lenge leve Mongoland! Klassikeren som satte Stavanger på filmkartet fyller hele 25 år. I år inviterer vi til en helt spesiell feiring lørdag 19. desember.",
-   "tags": "film tradisjon fest"
-  },
   {
    "date": "2026-12-22",
    "t": "19:00",
