@@ -359,6 +359,18 @@
    "tags": "konsert"
   },
   {
+   "date": "2027-01-30",
+   "t": "20:00",
+   "title": "WA SKJER! - En hyllest til Svein Tang Wa",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "konsert",
+   "url": "https://www.folken.no/shows/17532-wa-skjer-en-hyllest-til-svein-tang-wa",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017532/mediumwa-lt.jpg.jpg",
+   "desc": "",
+   "tags": "konsert"
+  },
+  {
    "date": "2027-02-02",
    "t": "20:00",
    "title": "FolkenQuiz - hver tirsdag!",
@@ -933,6 +945,18 @@
    "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017577/mediumFolkenquiz%20Linticket.jpg.jpg",
    "desc": "Den tradisjonsrike quizen på Folken ruller hver tirsdag i Akvariet, Folkens fine bar i 1. etasje.",
    "tags": "quiz"
+  },
+  {
+   "date": "2027-12-15",
+   "t": "19:00",
+   "title": "Julepubkor med Nils Christian Fossdal",
+   "venue": "Folken",
+   "actor": "Folken",
+   "cat": "konsert",
+   "url": "https://www.folken.no/shows/17662-julepubkor-med-nils-christian-fossdal",
+   "img": "https://www4.linticket.no/bilder/Folken/arrangementer_resized/00000017662/mediumJulepubkor_krediter_foto_PaI__l_Christensen_Stavanger_Aftenblad.jpg.jpg",
+   "desc": "",
+   "tags": "konsert"
   },
   {
    "date": "2028-03-31",
