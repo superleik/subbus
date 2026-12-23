@@ -1117,6 +1117,18 @@
    "tags": "sinfonietta samtid konsert"
   },
   {
+   "date": "2027-03-12",
+   "t": "19:00",
+   "title": "Inge Engelsvold",
+   "venue": "Tou",
+   "actor": "Tou Scene",
+   "cat": "konsert",
+   "url": "https://www.touofficial.com/events/inge-engelsvold/zTDjTOqAxF",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_AJ3yPfF_a",
+   "desc": "Med tre nye album – «Protest», «Spelmann» og «Natur» – i serien Move, inviterer Inge Engelsvold til en konsert i skjæringspunktet mellom elektronisk musikk, melodiske landskap og improvisasjon.",
+   "tags": "albumrelease elektronika synth"
+  },
+  {
    "date": "2027-04-13",
    "t": "20:00",
    "title": "Den jævla biffen - Martin Olaussen",
@@ -1223,6 +1235,18 @@
    "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_kquFfkFCV",
    "desc": "Julie Henrikke kommer til Stavanger med ny musikk og store planer for året som kommer. I 2027 slipper hun sitt nye album «Bestandig», oppfølgeren til debutplaten «Hver gang noe minner om deg» (2023), som høstet strålende anmeldelser og sikret henne en Spellemann-nominasjon.",
    "tags": "singer-songwriter resepsjonen"
+  },
+  {
+   "date": "2027-12-22",
+   "t": "19:00",
+   "title": "Hørte du?",
+   "venue": "Tou",
+   "actor": "Tou Scene",
+   "cat": "konsert",
+   "url": "https://www.touofficial.com/events/h-rte-du/EATDgkK1zO",
+   "img": "https://ik.imagekit.io/mfgbmrqfuvo/venues/event_8MtY7cIhw",
+   "desc": "Etter fjorårets suksess kjører vi på med en ny julekonsert på Tou!",
+   "tags": "musikk veldedighetskonsert hemmelige-artister"
   }
  ],
  "jazzforum": [
